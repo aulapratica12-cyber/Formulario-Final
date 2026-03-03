@@ -1,0 +1,123 @@
+body {
+/*
+    font-family: Arial, sans-serif;
+    background-color: #b2b2d4;
+    padding: 20px;
+*/
+background-image: url(https://images.pexels.com/photos/1257860/pexels-photo-1257860.jpeg?_gl=1*uk8pop*_ga*MTEyMzE2ODc5Mi4xNzcxMzY4ODE0*_ga_8JE65Q40S6*czE3NzE0MzQ1MDckbzIkZzEkdDE3NzE0MzQ1MzgkajI5JGwwJGgw);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgb(198, 201, 233);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 100%; 
+}
+
+fieldset {
+    display: flex;
+    flex-wrap: wrap;       
+    gap: 20px;             
+    border: 3px solid #010;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+fieldset h3 {
+    width: 100%;       
+    margin-bottom: 10px; 
+    flex-basis: 100%;  
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column; 
+    flex: 1 1 200px;        
+    min-width: 250px;       
+}
+
+
+input, select {
+    padding: 8px;
+    border: 2px solid black;
+    border-radius: 4px;
+    width: 100%;           
+    box-sizing: border-box; 
+}
+
+.required-mark {
+    color: #ff0000; 
+    font-weight: bold;
+    font-size:larger; 
+    margin-left: 2px; 
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.error-msg {
+    color: red;
+    font-size: 0.8rem;
+    display: none; /* Escondido por padrão */
+    margin-top: 4px;
+}
+
+.invalid input, .invalid select {
+    border-color: red;
+}
+
+.invalid .error-msg {
+    display: block;
+}
+
+.password-wrapper {
+    display: flex;
+    gap: 5px;
+}
+
+.password-wrapper input {
+    flex-grow: 1;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+}
+
+.lista-requisitos {
+    color: rgb(16, 161, 52); 
+    padding-left: 20px; 
+    margin-top: 5px;
+    line-height: 2.0;
+    font-size:14px;
+}
+
+.lista-requisitos li::marker {
+    color: rgb(16, 161, 52); 
+}
+
